@@ -17,4 +17,5 @@ jobs:
         with:
           node-version: '24'
       - run: npm ci --ignore-scripts
-      - run: node --check index.js
+      - run: npm run build
+      - run: node --check dist/index.js

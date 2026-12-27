@@ -18,7 +18,8 @@ Use Node.js 24 and npm.
 git clone https://github.com/Sohail-AI-Architect/cli_number_guessing_game.git
 cd cli_number_guessing_game
 npm ci --ignore-scripts
-node index.js
+npm run build
+npm start
 ~~~
 
 Run another round to try a new number.
@@ -29,7 +30,8 @@ No environment keys are required for this example.
 
 ~~~sh
 npm ci --ignore-scripts
-node --check index.js
+npm run build
+node --check dist/index.js
 ~~~
 
 ## Attribution
