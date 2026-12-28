@@ -1,55 +1,39 @@
-# CLI Number Guessing Game
+# Number guessing game
 
-A fun **Command Line Interface (CLI) Number Guessing Game** built with **TypeScript** and **Node.js**.  
-The program randomly selects a number, and the user has to guess it.  
+Play a short guessing game in the terminal.
 
----
+[![CI](https://github.com/Sohail-AI-Architect/cli_number_guessing_game/actions/workflows/ci.yml/badge.svg)](https://github.com/Sohail-AI-Architect/cli_number_guessing_game/actions/workflows/ci.yml) ![TypeScript](https://img.shields.io/badge/TypeScript-155e75?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-374151?style=flat-square) ![License](https://img.shields.io/badge/license-MIT-166534)
 
-## ✨ Features
-- Random number generation 🎲  
-- User input handled with **Inquirer**  
-- Instant feedback for correct / wrong guesses  
-- Simple and interactive CLI experience  
+[Check runs](https://github.com/Sohail-AI-Architect/cli_number_guessing_game/actions) · [Report an issue](https://github.com/Sohail-AI-Architect/cli_number_guessing_game/issues)
 
----
+## How it works
 
-## 📦 Installation
+The command reads a guess, compares it with a generated number and reports the result.
 
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/<your-username>/cli-number-guessing-game.git
+## Run locally
 
-Navigate into the folder:
+Use Node.js 24 and npm.
 
-cd cli-number-guessing-game
+~~~sh
+git clone https://github.com/Sohail-AI-Architect/cli_number_guessing_game.git
+cd cli_number_guessing_game
+npm ci --ignore-scripts
+npm run build
+npm start
+~~~
 
+Run another round to try a new number.
 
-Install dependencies:
+No environment keys are required for this example.
 
-npm install
+## Verify changes
 
-🚀 Usage
-Run in development mode (TypeScript directly):
-npx ts-node src/index.ts
+~~~sh
+npm ci --ignore-scripts
+npm run build
+node --check dist/index.js
+~~~
 
-Or if you have scripts in package.json:
+## Attribution
 
-
-Build and run compiled version:
-
-
-
-🎯 Example
-🎯 Welcome to the Number Guessing Game!
-? Guess a number between 1 and 10: 7
-❌ Oops! The correct number was 3.
-
-🛠️ Built With
-
-TypeScript
-
-Node.js
-
-Inquirer
-
-✨ Have fun guessing!
+The package credits Syeda Shanzay as the author.
